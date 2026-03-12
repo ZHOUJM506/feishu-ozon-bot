@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/bot.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/bot"
+    },
+    {
+      "src": "/",
+      "dest": "/api/bot"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+}

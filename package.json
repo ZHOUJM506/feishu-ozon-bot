@@ -1,0 +1,13 @@
+{
+  "name": "feishu-ozon-bot",
+  "version": "1.0.0",
+  "description": "Ozon跨境电商飞书机器人",
+  "main": "api/bot.js",
+  "scripts": {
+    "start": "node api/bot.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.x"
+  }
+}
